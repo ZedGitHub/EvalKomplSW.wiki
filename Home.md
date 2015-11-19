@@ -1,4 +1,4 @@
-Hier machen wir die Tasks
+Hier machen wir die Tasks, jeder macht sich ne seite und trägt sein zeug ein
 
 gui 3h ohne diagramme
 
