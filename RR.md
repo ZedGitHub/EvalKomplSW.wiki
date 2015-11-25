@@ -8,3 +8,6 @@
 
 
 1h highchart anpassen
+
+
+2h chart/scriptstuff
