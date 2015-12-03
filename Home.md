@@ -1,6 +1,6 @@
 Hier machen wir die Tasks, jeder macht sich ne seite und trägt sein zeug ein
 
-gui 3h ohne diagramme  --- 4h  3,5h chart
+gui 3h ohne diagramme  --- 3h  3,5h chart
 
 model 2h brainstorming   --- 30min
 
